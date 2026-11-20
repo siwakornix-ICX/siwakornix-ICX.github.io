@@ -1273,6 +1273,30 @@
     });
 
 
+    /* ---------- ?debug=1 : on-screen diagnostics (for checking browsers we can't test here, e.g. Safari) ---------- */
+    (function(){
+      try { if (!new URLSearchParams(location.search).get('debug')) return; } catch (e) { return; }
+      var box = document.createElement('pre');
+      box.style.cssText = 'position:fixed;left:8px;right:8px;bottom:8px;z-index:99999;margin:0;padding:10px;max-height:45vh;overflow:auto;font:11px/1.45 monospace;white-space:pre-wrap;background:rgba(0,0,0,.85);color:#9f9;border-radius:8px';
+      var errs = [];
+      window.addEventListener('error', function(e){ errs.push(e.message + ' @' + (e.lineno || '')); paint(); });
+      function paint(){
+        box.textContent = [
+          'UA: ' + navigator.userAgent,
+          'viewport: ' + innerWidth + 'x' + innerHeight + ' dpr ' + devicePixelRatio,
+          'portrait(phone book): ' + portrait(),
+          'canFlip(desktop curl): ' + canFlip(),
+          'prefers-reduced-motion: ' + reduceMotion(),
+          'preserve-3d: ' + (window.CSS && CSS.supports ? CSS.supports('transform-style', 'preserve-3d') : '?'),
+          'backface: ' + (window.CSS && CSS.supports ? (CSS.supports('backface-visibility', 'hidden') || CSS.supports('-webkit-backface-visibility', 'hidden')) : '?'),
+          'rAF: ' + !!window.requestAnimationFrame,
+          'book open: ' + !book.hidden + ' | turning: ' + !!st + ' busy: ' + busy,
+          'errors: ' + (errs.length ? errs.join(' ; ') : 'none')
+        ].join(String.fromCharCode(10));
+      }
+      document.body.appendChild(box); paint(); setInterval(paint, 500);
+    })();
+
     /* ---------- skill chips -> projects that use them ---------- */
     (function(){
       var ALL = '*';
