@@ -10,7 +10,7 @@
 <meta property="og:title" content="Siwakorn Chansomboon — Full-Stack Software Engineer">
 <meta property="og:description" content=".NET microservices, Vue.js, warehouse robotics, IoT and central identity for manufacturing.">
 <meta name="twitter:card" content="summary_large_image">
-<meta property="og:image" content="https://siwakornix-icx.github.io/img/og-cover.png">
+<meta property="og:image" content="https://siwakornix-icx.github.io/img/og-cover.png?v=2">
 <meta property="og:url" content="https://siwakornix-icx.github.io/">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230E1B33'/><text x='50' y='67' font-size='52' font-family='Arial' font-weight='700' fill='%23C9A46A' text-anchor='middle'>SC</text></svg>">
 <script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('cv-theme');if(t==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
@@ -80,6 +80,9 @@
   .name-alt{font-size:17px;color:rgba(255,255,255,.72);margin:6px 0 0}
   .contact{margin:16px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
   .contact li{display:flex}
+  .site-li{display:none!important}   /* link to this site: only in the PDFs */
+  .design .site-li{display:flex!important}
+  @media print{ .site-li{display:flex!important} }
   @media (max-width:560px){
     .id{flex-direction:column;text-align:center;gap:18px}
     .who{flex:none;width:100%}
@@ -509,6 +512,7 @@
           <li><a href="tel:+66919159996"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>091-915-9996</a></li>
           <li><a href="mailto:siwakorn.ix@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>siwakorn.ix@gmail.com</a></li>
           <li><a href="https://www.linkedin.com/in/siwakorn-ix" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.2 1.5-2.2 2.9V21H9z"/></svg>linkedin.com/in/siwakorn-ix</a></li>
+          <li class="site-li"><a class="th" href="https://siwakornix-icx.github.io/?lang=th" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>siwakornix-icx.github.io</a><a class="en" href="https://siwakornix-icx.github.io/?lang=en" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>siwakornix-icx.github.io</a></li>
           <li class="age-li" hidden><span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><span class="age-txt"></span></span></li>
           <li><span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span class="th">กรุงเทพฯ · ทำงานได้ทั้ง Onsite / Hybrid / Remote</span><span class="en">Bangkok, Thailand · Onsite / Hybrid / Remote</span></span></li>
         </ul>
